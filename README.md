@@ -94,6 +94,16 @@ const winsly = {
 
 </div>
 
+
+## 📈 GitHub Activity Graph
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=winslylijo&bg_color=0d1117&color=1e8ba4&line=00d9ff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+
+</div>
+
+
 ## 🔥 Contribution Streak
 
 <div align="center">
