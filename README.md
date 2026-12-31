@@ -26,12 +26,31 @@ const winsly = {
 };
 ```
 
+
+
+
 ## 🌐 Connect With Me
 
 <div align="center">
 
+<a href="https://www.linkedin.com/in/winsly-lijo-00b88a2a8">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/l_7_softtech/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://x.com/lijo_winsly">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://www.l-7softtech.com">
+<img src="https://img.shields.io/badge/Website-1E8BA4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
 <a href="https://github.com/winslylijo">
-<img src="https://img.shields.io/badge/GitHub-Winsly%20Lijo-1e8ba4?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
