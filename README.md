@@ -1,44 +1,86 @@
 
 <div align="center">
 
-# W I N S L Y  L I J O
+<img width="100%" src="./Cinematic%20tech%20founder%20GitHub%20banner.png" alt="Winsly Lijo Banner"/>
 
-### Founder & Managing Director | L-7 SOFTTECH Private Limited
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1E8BA4&center=true&vCenter=true&width=650&lines=Technology+Entrepreneur;Building+Intelligent+Software;AI+%7C+SaaS+%7C+Digital+Innovation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1E8BA4&center=true&vCenter=true&width=700&lines=Technology+Entrepreneur;Founder+%26+Managing+Director;AI+%7C+SaaS+%7C+Software+Innovation" />
 
 </div>
 
----
+## 👨‍💻 About Me
 
-## About Me
+```javascript
+const winsly = {
+  name: "Winsly Lijo",
+  role: "Founder & Managing Director",
+  company: "L-7 SOFTTECH Private Limited",
+  location: "Tamil Nadu, India",
 
-- Founder & MD of **L-7 SOFTTECH Private Limited**
-- Building AI-powered business solutions
-- Passionate about SaaS and software innovation
-- Based in Tamil Nadu, India
+  focus: [
+    "Artificial Intelligence",
+    "Enterprise Software",
+    "SaaS Products",
+    "Digital Transformation"
+  ],
 
-## Technology Stack
+  mission: "Build. Innovate. Transform."
+};
+```
+
+## 🌐 Connect With Me
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=react,js,ts,nodejs,python,html,css,tailwind,firebase,mongodb,mysql,git,github,vscode&perline=7" />
+
+<a href="https://github.com/winslylijo">
+<img src="https://img.shields.io/badge/GitHub-Winsly%20Lijo-1e8ba4?style=for-the-badge&logo=github"/>
+</a>
+
 </div>
 
-## Product Portfolio
+## 🛠️ Technology Stack
 
-| Product | Industry |
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind"/>
+
+### Backend & Database
+
+<img src="https://skillicons.dev/icons?i=nodejs,python,firebase,mongodb,mysql"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+## 🚀 Product Portfolio
+
+| Product | Focus |
 |---|---|
-| NEXVORA | Multi-Service Marketplace |
-| LANDORA | Real Estate Technology |
-| LIFONEX | Healthcare Technology |
+| **NEXVORA** | Multi-Service Marketplace |
+| **LANDORA** | Real Estate Technology |
+| **LIFONEX** | Healthcare Technology |
+| **L-7 Enterprise AI** | AI Business Solutions |
 
-## GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=winslylijo&show_icons=true&theme=github_dark&title_color=1e8ba4&hide_border=true" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=winslylijo&theme=github_dark" alt="Profile analytics"/>
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=winslylijo&theme=github-dark-blue&hide_border=true" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=winslylijo&theme=github_dark" alt="Repository languages"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=winslylijo&theme=github_dark" alt="Commit languages"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=winslylijo&theme=github_dark" alt="GitHub stats"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=winslylijo&theme=github_dark&utcOffset=5.5" alt="Commit activity"/>
+
+</div>
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=winslylijo&theme=github-dark-blue&hide_border=true"/>
 
 </div>
 
@@ -49,5 +91,7 @@
 ### BUILD • INNOVATE • TRANSFORM
 
 **L-7 SOFTTECH PRIVATE LIMITED**
+
+Technology for a Better Tomorrow.
 
 </div>
