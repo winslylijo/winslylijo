@@ -94,3 +94,11 @@ const winsly = {
 Technology for a Better Tomorrow.
 
 </div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/winslylijo/winslylijo/output/github-snake.svg" alt="Contribution Snake"/>
+
+</div>
