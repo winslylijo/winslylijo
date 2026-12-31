@@ -1,16 +1,53 @@
-## Hi there 👋
 
-<!--
-**winslylijo/winslylijo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# W I N S L Y  L I J O
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Founder & Managing Director | L-7 SOFTTECH Private Limited
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1E8BA4&center=true&vCenter=true&width=650&lines=Technology+Entrepreneur;Building+Intelligent+Software;AI+%7C+SaaS+%7C+Digital+Innovation" />
+
+</div>
+
+---
+
+## About Me
+
+- Founder & MD of **L-7 SOFTTECH Private Limited**
+- Building AI-powered business solutions
+- Passionate about SaaS and software innovation
+- Based in Tamil Nadu, India
+
+## Technology Stack
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=react,js,ts,nodejs,python,html,css,tailwind,firebase,mongodb,mysql,git,github,vscode&perline=7" />
+</div>
+
+## Product Portfolio
+
+| Product | Industry |
+|---|---|
+| NEXVORA | Multi-Service Marketplace |
+| LANDORA | Real Estate Technology |
+| LIFONEX | Healthcare Technology |
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=winslylijo&show_icons=true&theme=github_dark&title_color=1e8ba4&hide_border=true" />
+
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=winslylijo&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### BUILD • INNOVATE • TRANSFORM
+
+**L-7 SOFTTECH PRIVATE LIMITED**
+
+</div>
