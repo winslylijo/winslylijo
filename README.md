@@ -1,8 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="./Cinematic%20tech%20founder%20GitHub%20banner.png" alt="Winsly Lijo Banner"/>
-
+<img width="100%" src="./Luminous%20AI%20Founder%20Brand%20Banner.png" alt="Winsly Lijo AI Founder Banner"/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1E8BA4&center=true&vCenter=true&width=700&lines=Technology+Entrepreneur;Founder+%26+Managing+Director;AI+%7C+SaaS+%7C+Software+Innovation" />
 
 </div>
